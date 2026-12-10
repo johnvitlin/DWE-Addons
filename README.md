@@ -21,7 +21,7 @@ Dynamic Web Extended includes the standard report options inherited from Dynamic
   - [Offline DWE User Guide (ZIP)](https://github.com/johnvitlin/DWE-User-Guide-Web/releases/latest/download/DWE_User_Guide_Offline.zip) — downloadable, searchable HTML documentation. Extract the ZIP file and open `index.html` in your web browser. No internet connection or local web server is required.
   - [PDF DWE User Guide](docs/DWE_User_Guide.pdf) — available for download, offline reading and printing.
 
-**Current release: 0.3.10**
+**Current release: 0.3.11**
 
 [Release history](CHANGELOG.md)
 
@@ -92,6 +92,14 @@ The Extended Events display combines a person's own events with relevant events 
 The Lifespans display provides a graphical comparison of the lives of a person and their immediate family, making it easier to see which family members were alive at the same time.
 
 ![Lifespans display](docs/images/lifespans.png)
+
+### Tree Viewer
+
+The interactive Tree Viewer supports configurable ancestor and descendant
+generation limits, individual branch expansion and collapse, and chart
+export in SVG, PNG and PDF formats.
+
+![Interactive Tree Viewer with branch controls](docs/images/tree-viewer-tab.png)
 
 ### Individual Citations
 

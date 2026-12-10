@@ -2,6 +2,35 @@
 
 Notable changes to Dynamic Web Extended (DWE) are recorded here.
 
+## Version 0.3.11 — December 2026
+
+### New features
+- Added inline display of PDF documents on Media pages, with controls to expand and restore the PDF viewer and a link to open the document in a new browser tab.
+- Upgraded the Topola Tree Viewer to use Topola 3.12.0.
+  - Added controls to expand and collapse individual branches of the tree.
+  - Added configurable limits for the number of ancestor and descendant generations displayed in the Tree Viewer.
+  - Added controls to expand or collapse all branches within the selected generation limits.
+  - Added options to display occupations and titles in the Tree Viewer.
+  - Added vector PDF export of tree charts.
+
+### Improvements
+- Set initial Tree Viewer generation limits to three ancestor and three descendant generations to reduce the risk of excessive chart sizes.
+- Improved report-generation progress allocations to better reflect the work performed during each stage.
+- Added detailed progress reporting during the calculation of Notable Records.
+- Improved GUI responsiveness during report generation.
+- Improved the internal handling of report-relative media paths in the Tree Viewer.
+- Updated Topola Viewer dependencies to address security vulnerabilities.
+
+### Fixes
+- Fixed an issue where the PDF viewer expansion button could fail on Media pages containing citations.
+- Improved the reliability of the original image button and PDF viewer expansion button by using delegated event handlers.
+
+### Documentation
+- Updated the User Guide to describe the new Tree Viewer settings and branch controls, including guidance on displaying large trees.
+- Added a screenshot illustrating the Tree Viewer branch controls for Plugin Manager Plus.
+- Added consolidated licence and third-party attribution documentation for the bundled Topola Viewer, its dependencies, fonts and icons.
+- Updated the build instructions and Topola Viewer integration documentation.
+
 ## Version 0.3.10 — November 2026
 
 ### New features
