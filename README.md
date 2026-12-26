@@ -21,7 +21,7 @@ Dynamic Web Extended includes the standard report options inherited from Dynamic
   - [Offline DWE User Guide (ZIP)](https://github.com/johnvitlin/DWE-User-Guide-Web/releases/latest/download/DWE_User_Guide_Offline.zip) — downloadable, searchable HTML documentation. Extract the ZIP file and open `index.html` in your web browser. No internet connection or local web server is required.
   - [PDF DWE User Guide](docs/DWE_User_Guide.pdf) — available for download, offline reading and printing.
 
-**Current release: 0.3.11**
+**Current release: 0.3.12**
 
 [Release history](CHANGELOG.md)
 
@@ -152,6 +152,16 @@ The distribution files and user documentation are maintained at:
 
 https://github.com/johnvitlin/DWE-Addons
 
+## Uninstalling DWE
+Uninstall with Gramps Plugin Manager:
+
+1. Open Gramps and select **Help → Plugin Manager**.
+2. Locate Dynamic Web Extended in the list of installed plugins.
+3. Select Dynamic Web Extended and click **Uninstall**.
+4. Close Plugin Manager and restart Gramps when prompted.
+
+Uninstalling Dynamic Web Extended does not remove your family tree data or any previously generated websites.
+
 ## Creating a website
 
 Open the required family tree in Gramps and select:
@@ -176,6 +186,12 @@ viewed locally.
 Each generated website also includes an **About** page. This identifies
 the versions of Dynamic Web Extended and Gramps used to generate the
 website and provides brief information about DWE.
+
+### Privacy and data security
+
+DWE provides options for controlling the information exported to a generated website. Website creators should review these options before generating and publishing a website.
+
+For information about exported data, GEDCOM files, external services, regeneration and publication of websites, see [Privacy and Data Security](https://johnvitlin.github.io/DWE-User-Guide-Web/chapters/21-privacy-and-data-security/).
 
 ## Viewing a report locally
 

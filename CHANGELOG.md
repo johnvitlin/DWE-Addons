@@ -2,6 +2,44 @@
 
 Notable changes to Dynamic Web Extended (DWE) are recorded here.
 
+## Version 0.3.12 — December 2026
+
+### Privacy and data security
+- Updated GEDCOM generation for the Tree Viewer to respect the website creator's options for excluding notes, sources, addresses and media.
+- Restricted the exported GEDCOM to records referenced by the included data, reducing the inclusion of unnecessary records.
+- Changed the default living people option to exclude living people when configuring a new DWE report.
+- Bundled the Vega, Vega-Lite and Vega-Embed libraries locally, eliminating the need to retrieve these libraries from external servers.
+- Bundled the existing OpenLayers JavaScript and CSS files locally. External requests to map tile providers remain necessary when displaying online maps.
+- Removed the unused Google Charts dependency.
+- Clarified in the Tree Viewer option help that the exported GEDCOM file is accessible to website visitors.
+- Removed stale GENDEX files when regenerating a website with the GENDEX option disabled.
+
+### Tree Viewer
+- Upgraded the bundled Topola Tree Viewer to use Topola 4.1.1.
+- Updated the underlying viewer implementation and dependencies while retaining DWE-specific functionality.
+- Bundled the Tree Viewer fonts locally, removing the need to retrieve fonts from external servers.
+- Improved the visibility of the focused person highlight.
+- Retained support for configurable generation limits, branch expansion and collapse, navigation between the Tree Viewer and Individual pages, and SVG, PNG and PDF chart exports.
+
+### Improvements
+- Improved the generated website file inventory to include theme and Quick Guide resources.
+- Reorganised Python imports for improved code maintainability.
+- Added automated regression tests for GEDCOM data exclusions and record filtering.
+
+### Fixes
+- Corrected the initialisation of GEDCOM media record processing to improve reliability.
+
+### Documentation
+- Updated the User Guide to reflect the privacy improvements and upgraded Tree Viewer.
+- Consolidated guidance on privacy and data security, including GEDCOM accessibility and external network requests.
+- Updated the third-party licence documentation for Topola Viewer and added licence documentation for the locally bundled Vega and OpenLayers libraries.
+- Added a local development deployment script and updated the development, testing, building and release instructions.
+
+### Important
+Website creators who previously generated websites with the Tree Viewer enabled and selected options to exclude notes, sources, addresses or media should regenerate their websites using this release and replace the previously published files.
+
+The Tree Viewer requires an exported GEDCOM file, which remains accessible to website visitors. Website creators should review their data inclusion and privacy settings before publishing a website.
+
 ## Version 0.3.11 — December 2026
 
 ### New features
