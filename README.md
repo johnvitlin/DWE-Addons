@@ -16,12 +16,14 @@ Report. Both reports can be installed and used in Gramps.
 Dynamic Web Extended includes the standard report options inherited from Dynamic Web Report (DWR), together with additional options and features introduced by DWE.
 
 - **Standard report options:** See the [Gramps Dynamic Web Report documentation](https://gramps-project.org/wiki/index.php/Addon:DynamicWeb_report) for help with the original DWR options.
-- **DWE additions and enhancements:** The DWE User Guide covers the additional features, configuration options and changes introduced by Dynamic Web Extended. It is available in three formats:
+
+- **DWE additions and enhancements:** The DWE User Guide covers the additional features, configuration options and changes introduced by Dynamic Web Extended. It is available in two formats:
   - [Online DWE User Guide](https://johnvitlin.github.io/DWE-User-Guide-Web/) — searchable documentation accessible through your web browser.
   - [Offline DWE User Guide (ZIP)](https://github.com/johnvitlin/DWE-User-Guide-Web/releases/latest/download/DWE_User_Guide_Offline.zip) — downloadable, searchable HTML documentation. Extract the ZIP file and open `index.html` in your web browser. No internet connection or local web server is required.
-  - [PDF DWE User Guide](docs/DWE_User_Guide.pdf) — available for download, offline reading and printing.
 
-**Current release: 0.3.12**
+The User Guide is maintained independently of DWE addon releases, allowing documentation updates to be made available without requiring users to update or reinstall the addon.
+
+**Current release: 0.3.13**
 
 [Release history](CHANGELOG.md)
 
@@ -190,6 +192,8 @@ website and provides brief information about DWE.
 ### Privacy and data security
 
 DWE provides options for controlling the information exported to a generated website. Website creators should review these options before generating and publishing a website.
+
+When privacy or filtering options become more restrictive, it is strongly recommended that the website be generated in a new or empty output directory. When replacing a published website, ensure that obsolete files are removed from the web server.
 
 For information about exported data, GEDCOM files, external services, regeneration and publication of websites, see [Privacy and Data Security](https://johnvitlin.github.io/DWE-User-Guide-Web/chapters/21-privacy-and-data-security/).
 

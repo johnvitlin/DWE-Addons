@@ -2,6 +2,33 @@
 
 Notable changes to Dynamic Web Extended (DWE) are recorded here.
 
+## Version 0.3.13 — December 2026
+
+### Privacy and data security
+- Removed the developer Notes Review page (`notesreview.html`), which could contain notes excluded by the website's export settings.
+- Added automatic removal of obsolete Notes Review files when regenerating an existing website.
+- Removed the absolute local filesystem path from the GEDCOM file header used by the Tree Viewer.
+- Added automatic removal of obsolete JavaScript database files when regenerating an existing website.
+- Added error notifications when obsolete files cannot be removed.
+
+### Fixes
+- Removed unintended citation markers displayed against tracked relatives on the Home page.
+
+### Documentation
+- Updated the Privacy and Data Security chapter of the User Guide.
+- Clarified the handling of original media paths, repository contact details, Internet records and attributes.
+- Expanded guidance on regenerating and replacing published websites, including the handling of obsolete media files and thumbnails.
+- Added guidance on publishing information imported from untrusted sources.
+- Discontinued distribution of the PDF User Guide in favour of the searchable online and downloadable offline HTML User Guides, reducing the addon package size and simplifying documentation updates.
+
+### Important
+
+Website creators who have generated websites using earlier versions of DWE should upgrade to this release, regenerate their websites and ensure that any copies of `notesreview.html` are removed from published websites and previously distributed website archives.
+
+When privacy or filtering options become more restrictive, it is strongly recommended that the website be generated in a new or empty output directory. Previously copied media files and thumbnails may remain in an existing output directory.
+
+When updating a published website, ensure that obsolete files are removed from the web server. Simply uploading newly generated files may not remove files from earlier generations.
+
 ## Version 0.3.12 — December 2026
 
 ### Privacy and data security
